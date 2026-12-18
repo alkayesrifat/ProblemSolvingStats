@@ -3,10 +3,10 @@
 
 | OJ | Username | Solve Count |
 | -- | -------- | ----------- |
-| Codeforces | [alkayesrifat](https://codeforces.com/profile/alkayesrifat) | 847 |
+| Codeforces | [alkayesrifat](https://codeforces.com/profile/alkayesrifat) | 871 |
 | CodeChef | [alkayesrifat](https://www.codechef.com/users/alkayesrifat) | 394 |
 | LeetCode | [alkayesrifat](https://leetcode.com/u/alkayesrifat) | 117 |
-| AtCoder | [alkayesrifat](https://atcoder.jp/users/alkayesrifat) | 96 |
+| AtCoder | [alkayesrifat](https://atcoder.jp/users/alkayesrifat) | 99 |
 | CSES | [alkayesrifat](https://cses.fi/user/317773) | 28 |
 | Code360 | [alkayesrifat](https://www.naukri.com/code360/profile/alkayesrifat) | 20 |
 | KEP.uz | [alkayesrifat](https://kep.uz/users/alkayesrifat) | 20 |
@@ -20,6 +20,6 @@
 | RoboContest | [alkayesrifat](https://robocontest.uz/profile/alkayesrifat) | 1 |
 | QOJ.ac | [alkayesrifat](https://qoj.ac/user/profile/alkayesrifat) | 1 |
 | Baekjoon | [alkayesrifat](https://www.acmicpc.net/user/alkayesrifat) | 1 |
-| Total | | 1581 |
+| Total | | 1608 |
 
-Last Updated: 14 October , 2026
+Last Updated: 18 December , 2026
